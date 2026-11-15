@@ -47,3 +47,10 @@ alias idf-bringup=". $HOME/Dev/esp/esp-idf/export.sh"
 alias fp='nvim $(fzf -m --preview="bat --color=always {}")'
 source <(fzf --zsh)
 
+# Automatically list directory contents after cd, except in home
+chpwd() {
+  if [[ "$PWD" != "$HOME" ]]; then
+    ls -la
+  fi
+}
+
