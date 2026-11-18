@@ -39,11 +39,6 @@ export PATH="~/.local/share/nvim/mason:$PATH"
 # Open man page in Neovim when running the man command
 export MANPAGER="nvim +Man!"
 
-# ESP32 development-related
-# Remember to remove export and alias when no longer doing ESP32 development
-export IDF_TOOLS_PATH="$HOME/Dev/esp/.espressif"
-alias idf-bringup=". $HOME/Dev/esp/esp-idf/export.sh"
-
 alias fp='nvim $(fzf -m --preview="bat --color=always {}")'
 source <(fzf --zsh)
 
